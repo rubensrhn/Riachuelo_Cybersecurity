@@ -48,6 +48,7 @@ O ataque foi bem-sucedido, identificando a credencial correta após sanitizaçã
 Alvo: 192.168.56.101
 Usuário: admin
 Senha identificada: password
+
 🛡️ Medidas de Mitigação
 
 Após os testes, foram documentadas as seguintes recomendações:
