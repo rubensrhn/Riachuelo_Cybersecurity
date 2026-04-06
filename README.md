@@ -1,6 +1,8 @@
+# Projeto DIO (Riachuelo Cybersecurity) -  Pentest Prático com Kali Linux & (Medusa, Hydra)
+
 BOOTCAMP - RIACHUELO CYBERSECURITY
 
-Security Project: Pentest Prático com Kali Linux & Medusa Este repositório contém a documentação detalhada e os artefatos do desafio prático realizado na plataforma DIO. O objetivo principal é simular ataques de força bruta em ambientes controlados para entender vulnerabilidades e aplicar medidas de mitigação.
+Security Project: Pentest Prático com Kali Linux & (Medusa, Hydra) Este repositório contém a documentação detalhada e os artefatos do desafio prático realizado na plataforma DIO. O objetivo principal é simular ataques de força bruta em ambientes controlados para entender vulnerabilidades e aplicar medidas de mitigação.
 
 🎯 Objetivo do Projeto Implementar um ambiente de testes de invasão para explorar protocolos comuns (FTP, SMB, HTTP) utilizando a ferramenta Medusa, validando falhas de configuração e senhas fracas em máquinas deliberadamente vulneráveis.
 
